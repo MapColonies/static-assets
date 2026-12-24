@@ -568,3 +568,9 @@
 .mc-icon-No-Entry:before {
   content: "\e9a1";
 }
+.mc-icon-Default:before {
+  content: "\e9a2";
+}
+.mc-icon-Default-Filled:before {
+  content: "\e9a3";
+}
