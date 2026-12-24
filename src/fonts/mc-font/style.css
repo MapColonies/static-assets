@@ -559,3 +559,18 @@
   margin-left: -1em;
   color: rgb(0, 181, 238);
 }
+.mc-icon-Basemaps-Settings:before {
+  content: "\e99f";
+}
+.mc-icon-Active-Layers:before {
+  content: "\e9a0";
+}
+.mc-icon-No-Entry:before {
+  content: "\e9a1";
+}
+.mc-icon-Default:before {
+  content: "\e9a2";
+}
+.mc-icon-Default-Filled:before {
+  content: "\e9a3";
+}
