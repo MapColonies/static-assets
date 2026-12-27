@@ -574,3 +574,6 @@
 .mc-icon-Default-Filled:before {
   content: "\e9a3";
 }
+.mc-icon-Ellipse-Filled:before {
+  content: "\e9a4";
+}
